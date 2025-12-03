@@ -10,6 +10,7 @@ class MiParseador {
         $this->parser = new Parser();
         $this->lexer = new Lexer();
     }
+    
     public function setLexico(string $texto) {
         $lineas = explode("\n", $texto);
         foreach ($lineas as $linea) {
